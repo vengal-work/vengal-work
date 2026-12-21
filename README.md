@@ -4,7 +4,8 @@
 
 ## Vengal Reddy Gaddam
 
-**Senior Platform Engineer** · AI/ML Platforms, MLOps & GenAI on AWS
+**Senior Platform Engineer** · AI/ML Platforms, MLOps & GenAI on AWS<br>
+Currently **Senior Manager, AI/ML Platform** at **BMW TechWorks India**
 
 I take AI, ML and cloud systems from business problem to production on AWS,<br>
 with guardrails, observability and cost control built in.
@@ -23,7 +24,7 @@ with guardrails, observability and cost control built in.
 
 | | Role | Company | Years |
 |:---:|:---|:---|:---:|
-| <img src="assets/icons/bmw.png" width="40" alt="BMW Group"> | **Senior Manager, AI/ML Platform** | BMW TechWorks India | 2025 – 2026 |
+| <img src="assets/icons/bmw.png" width="40" alt="BMW Group"> | **Senior Manager, AI/ML Platform** | BMW TechWorks India | 2025 – Present |
 | <img src="assets/icons/cba.png" width="40" alt="Commonwealth Bank"> | **Platform Engineer** | Commonwealth Bank of Australia | 2024 – 2025 |
 | <img src="assets/icons/cargill.png" width="40" alt="Cargill"> | **Machine Learning Platform Engineer** | Cargill | 2022 – 2024 |
 | <img src="assets/icons/infosys.png" width="40" alt="Infosys"> | **Associate Consultant, Cloud & DevOps** | Infosys | 2021 – 2022 |
